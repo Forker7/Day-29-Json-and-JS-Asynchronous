@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head> </head>
+  <body>
+    <h2>USING ASYNC AND AWAIT IN JS</h2>
+    <p id="result"></p>
+
+    <script>
+      async function add(a, b) {
+        let response = (await a) + b;
+        display(response);
+      }
+
+      function display(some) {
+        document.getElementById("result").innerHTML = some;
+      }
+      add(55, 77);
+    </script>
+  </body>
+</html>
